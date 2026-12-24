@@ -7,13 +7,14 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #f4f5fb;
-    color: #333;
+    background: #f1f8f3;
+    color: #344b3a;
     line-height: 1.6;
 }
 
+/* Header */
 header {
-    background: linear-gradient(135deg, #4935a8, #8065e8);
+    background: linear-gradient(135deg, #14532d, #22c55e);
     color: white;
     text-align: center;
     padding: 60px 20px;
@@ -23,16 +24,18 @@ header h1 {
     margin-bottom: 10px;
 }
 
+/* Section */
 section {
     padding: 40px 20px;
     text-align: center;
 }
 
 section h2 {
-    color: #4935a8;
+    color: #15803d;
     margin-bottom: 20px;
 }
 
+/* Courses */
 ul {
     list-style: none;
 }
@@ -43,11 +46,19 @@ ul li {
     margin: 10px auto;
     max-width: 400px;
     border-radius: 10px;
-    box-shadow: 0 2px 8px #ddd;
+    border-left: 5px solid #22c55e;
+    box-shadow: 0 2px 8px rgba(34, 100, 55, 0.12);
+    transition: 0.3s;
 }
 
+ul li:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(34, 100, 55, 0.2);
+}
+
+/* Footer */
 footer {
-    background: #29213f;
+    background: #14532d;
     color: white;
     text-align: center;
     padding: 25px;
